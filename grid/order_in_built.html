@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Grid system</title>
+    <style>
+        .cbox {
+            border:2px solid black;
+        }
+        .row_box {
+            border:2px solid yellow;
+        }
+        .box1 {
+            height: 60px;
+            background-color: red;
+            border: 1px solid black;
+        }
+        .box2 {
+            height: 60px;
+            background-color: green;
+            border: 1px solid black;
+        }
+        .box3 {
+            height: 60px;
+            background-color: blue;
+            border: 1px solid black;
+        }
+        .box4 {
+            height: 60px;
+            background-color: violet;
+            border: 1px solid black;
+        }
+        .box5 {
+            height: 60px;
+            background-color: orange;
+            border: 1px solid black;
+        }
+        .box6 {
+            height: 60px;
+            background-color: brown;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container cbox">
+        <div class="row row_box">
+            <div class="col box1"><h3>first</h3></div>
+            <div class="col order-last box2"><h3>second</h3></div>
+            <div class="col box3"><h3>third</h3></div>
+            <div class="col box4"><h3>fourth</h3></div>
+            <div class="col order-first  box5"><h3>fifth</h3></div>
+            <div class="col box6"><h3>sixth</h3>></div>
+        </div>
+    </div>
+    <script src="js/bootstrap.min.js"></script>
+</body>
+</html>

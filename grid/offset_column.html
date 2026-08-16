@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>offset-column</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Grid system</title>
+    <style>
+        .cbox {
+            border:2px solid black;
+        }
+        .row_box {
+            border:2px solid yellow;
+        }
+        .box1 {
+            height: 60px;
+            background-color: red;
+            border: 1px solid black;
+        }
+        .box2 {
+            height: 60px;
+            background-color: green;
+            border: 1px solid black;
+        }
+        .box3 {
+            height: 60px;
+            background-color: blue;
+            border: 1px solid black;
+        }
+        .box4 {
+            height: 60px;
+            background-color: violet;
+            border: 1px solid black;
+        }
+        .box5 {
+            height: 60px;
+            background-color: orange;
+            border: 1px solid black;
+        }
+        .box6 {
+            height: 60px;
+            background-color: brown;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container cbox">
+        <div class="row row_box">
+            <div class="col-4 box1"> </div> first 4 columns got merge  (this div will be at start of the container)
+            <div class="col-2 box2 offset-6"></div> // leaving 6 columns, 2 columns got merge means total 4+6+2 =12 columns so that why this div will be at end of the container
+        </div>
+    </div>
+    <script src="js/bootstrap.min.js"></script>
+</body>
+</html>
+
+    </div>
+</body>
+</html>

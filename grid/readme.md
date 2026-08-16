@@ -30,7 +30,7 @@
 
     -- We can rearrange the columns using order class and it will make first div to place as last div etc..
     -- We have 2 inbuilt order classes : 
-            order-first : it will make that div to be shown as first column in a row
+            order-first : it will make that div to d be shown as first column in a row
             order-last : it will make that div to be shown as last column in a row
             order-md-first
             order-md-last   
@@ -42,5 +42,18 @@
             order-xl-<num>
             order-lg-<num>
             order-sm-<num>
+
+### Offset column ###
+
+    -- it means leaving few columns based on offset number and the remaining cols in row will move to next or new line
+
+    syntax : 
+    offset-<num>
+    offset-<breakpoint>-<num>
+
+### Nesting a row in a cloumns ###
+
+    -- We can create a row in a columns and that row again will have 12 columns
+    syntax : just need to create row class along with column class in main column class
 
     
